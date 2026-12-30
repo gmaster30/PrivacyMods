@@ -1,5 +1,5 @@
 # Disclaimer
-This is a personal mod and has heavy AI usage
+This are personal mods and AI is heavily used
 
 # VMOS Plus
 Run a second instance of android on your phone
