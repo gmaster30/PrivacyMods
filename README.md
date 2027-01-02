@@ -1,6 +1,9 @@
 # Disclaimer
 These are personal mods and AI is heavily used
 
+# WPS Office
+https://github.com/gmaster30/PrivacyMods/releases/tag/WPS_Office
+
 # VMOS Plus
 Run a second instance of android on your phone
 
